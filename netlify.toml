@@ -1,0 +1,4 @@
+[build]
+  base    = "时间间隔计算"
+  command = "npm ci && npm run build"
+  publish = "dist"
